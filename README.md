@@ -5,7 +5,7 @@
 <p><b>Documentación técnica, metodologías de ataque y reportes de auditoría de máquinas HTB.</b></p>
 
 [![Plataforma](https://img.shields.io/badge/Plataforma-Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com)
-[![Máquinas](https://img.shields.io/badge/Máquinas_Resueltas-64-blue?style=for-the-badge)](https://profile.hackthebox.com/profile/019c3639-2e8e-730f-a9ff-b7cc43ef6a4f?utm_medium=copy_url)
+[![Máquinas](https://img.shields.io/badge/Máquinas_Resueltas-73-blue?style=for-the-badge)](https://profile.hackthebox.com/profile/019c3639-2e8e-730f-a9ff-b7cc43ef6a4f?utm_medium=copy_url)
 
 </div>
 
@@ -94,6 +94,7 @@
 | **Administrator** | `Media` | 🪟 Windows | • Enumeración de Active Directory.<br>• Encadenación de multiples movimientos laterales aprovechando privilegios inseguros en AD.<br>• Explotación de DCSync y Pass-The-Hash. | [📖 Leer](https://github.com/omarHdz59/CTF-Writeups/blob/main/Medium-HTB/Administrator/Administrator.md) |
 | **BabyTwo** | `Media` | 🪟 Windows | • Enumeración de Active Directory con BloodHound.<br>• Ejecución arbitraria de comandos a través de scripts de inicio de sesión en SYSVOL.<br>• Escalada de privilegios mediante abuso de GPO. | [📖 Leer](https://github.com/omarHdz59/CTF-Writeups/blob/main/Medium-HTB/BabyTwo/BabyTwo.md) |
 | **Certified** | `Media` | 🪟 Windows | • Enumeración de Active Directory con BloodHound.<br>• Cadena de explotación a través del abuso de ACL inseguros.<br>• Shadow Credentials Attack. <br>• Abuso de plantilla ESC9 (No Security Extension Flag). | [📖 Leer](https://github.com/omarHdz59/CTF-Writeups/blob/main/Medium-HTB/Certified/Certified.md) |
+| **Manager** | `Media` | 🪟 Windows | • Enumeración de usuarios a través de RID por fuerza bruta y Password spraying.<br>• Lectura de archivos arbitraria con MSSQL.<br>• Abuso de plantilla ESC7 (`manageCA`). | [📖 Leer](https://github.com/omarHdz59/CTF-Writeups/blob/main/Medium-HTB/Manager/Manager.md) |
 
 ---
 
