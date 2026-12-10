@@ -58,6 +58,7 @@
 | **GoodGames** | `Fácil` | 🐧 Linux | • SQL Injection (Bypass de Login) y exfiltración de datos.<br>• Server-Side Template Injection (SSTI) en motor Jinja2.<br>• Escape de contenedor Docker mediante abuso de montajes e Inode compartidos. | [📖 Leer](https://github.com/omarHdz59/CTF-Writeups/tree/main/Easy-HTB/GoodGames/GoodGames.md) |
 | **Keeper** | `Fácil` | 🐧 Linux | • Abuso de credenciales por defecto y reutilización de contraseñas.<br>• Volcado de memoria del proceso KeePass para extracción de Master Key. | [📖 Leer](https://github.com/omarHdz59/CTF-Writeups/tree/main/Easy-HTB/Keeper/Keeper.md) |
 | **OpenSource** | `Fácil` | 🐧 Linux | • Análisis de historial de commits en Git para extracción de credenciales.<br>• Directory Traversal / Bypass de sanitización en Flask.<br>• Port Forwarding con Chisel + abuso de Cron Jobs locales. | [📖 Leer](https://github.com/omarHdz59/CTF-Writeups/tree/main/Easy-HTB/OpenSource/OpenSource.md) |
+| **Curling** | `Fácil` | 🐧 Linux | • Abuso de Information leakage para acceso a panel de administración Joomla (Acceso inicial).<br>• Decodificación de hexadecimal y múltiples capas de compresión para extracción de credenciales (Movimiento lateral).<br>• Explotación de tareas programadas CRON mediante el abuso de permisos inseguros (Escalada de privilegios). | [📖 Leer](https://github.com/omarHdz59/CTF-Writeups/blob/main/Easy-HTB/Curling/Curling.md) |
 
 ---
 
